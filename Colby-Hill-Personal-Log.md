@@ -1,1 +1,1 @@
-Setting up my personal wiki
+9/4/19: Met with my team to discuss our choices for M1, set up my personal wiki for M1.

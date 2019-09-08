@@ -1,0 +1,5 @@
+# September 4th 2019 
+Met with team to complete the M1: Form Teams Milestone. 
+
+# September 8th 2019
+Began personal log on GitHub. Added Milestones to GitHub as issues.

@@ -1,0 +1,1 @@
+Started personal log, completed milestone 1, coordinated team meetup times for each week of the semester. 

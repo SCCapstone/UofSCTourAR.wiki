@@ -1,6 +1,6 @@
 # Logs
 
-Joe Basile
+[Joe Basile](https://github.com/SCCapstone/UofSCTourAR/wiki/Joseph-Basile-Personal-Log)
 
 [Colby Hill](https://github.com/SCCapstone/UofSCTourAR/wiki/Colby-Hill-Personal-Log)
 

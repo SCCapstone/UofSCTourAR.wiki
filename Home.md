@@ -1,4 +1,6 @@
-# Logs
+[Team Organization](https://github.com/SCCapstone/UofSCTourAR/wiki/Team-Organization)
+
+## Logs
 
 [Joe Basile](https://github.com/SCCapstone/UofSCTourAR/wiki/Joseph-Basile-Personal-Log)
 
@@ -10,4 +12,4 @@
 
 [Prithvi Tippabhatla](https://github.com/SCCapstone/UofSCTourAR/wiki/Prithvi-Tippabhatla-Personal-Log)
 
-[### Team Organization](https://github.com/SCCapstone/UofSCTourAR/wiki/Team-Organization)
+

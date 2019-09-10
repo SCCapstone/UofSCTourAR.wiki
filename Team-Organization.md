@@ -1,8 +1,16 @@
 # Contact Information
 Prithvi Tippabhatla - prithvi@email.sc.edu
+
+
 Ayla Nickerson - aylan@email.sc.edu
+
+
 Colby Hill - colbyah@email.sc.edu
+
+
 Wade Lewis - wclewis@email.sc.edu
+
+
 Joe Basile - jjbasile@email.sc.edu
 
 # Meeting Times

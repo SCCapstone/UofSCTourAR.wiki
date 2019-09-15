@@ -1,7 +1,7 @@
 ## General
 [Team Organization](https://github.com/SCCapstone/UofSCTourAR/wiki/Team-Organization)
 
-[Project Description](https://github.com/SCCapstone/UofSCTourAR.wiki.git)
+[Project Description](https://github.com/SCCapstone/UofSCTourAR/wiki/Project-Description)
 
 ## Logs
 [Joe Basile](https://github.com/SCCapstone/UofSCTourAR/wiki/Joseph-Basile-Personal-Log)

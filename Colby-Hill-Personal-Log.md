@@ -1,1 +1,8 @@
-9/4/19: Met with my team to discuss our choices for M1, set up my personal wiki for M1.
+# September 4th, 2019 
+Met with the team to complete the M1: Form Teams Milestone. 
+
+# September 8th, 2019
+Began personal log on GitHub.
+
+# September 15th, 2019
+Met with my team to complete Milestone 4: Project Description and Personas

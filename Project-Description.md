@@ -1,1 +1,3 @@
 Goals, vision, and platform
+
+The goal of our project is to have a unified navigation platform with which students, alumni, parents, and visitors are able to easily learn about **and successfully navigate themselves around the campus of** our university. Our vision for this project is an iOS**(/Android?)** application that gives users valuable information about our school that they would otherwise have to search the web for. This includes building-specific information such as population of students in each major, purpose and history of each building on campus, and **navigational directions between buildings**. We will be building this application using Unity, and we will be deploying it to iOS **and Android** devices. 

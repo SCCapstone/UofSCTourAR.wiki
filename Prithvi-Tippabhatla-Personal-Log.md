@@ -3,3 +3,6 @@ Met with team to complete the M1: Form Teams Milestone.
 
 # September 8th 2019
 Began personal log on GitHub. Added Milestones to GitHub as issues.
+
+# September 15th 2019
+Created [Project Description](https://github.com/SCCapstone/UofSCTourAR/wiki/Project-Description) wiki page.

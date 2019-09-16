@@ -19,5 +19,5 @@
 
 [Persona 2](https://github.com/SCCapstone/UofSCTourAR/wiki/Persona-2:-(give-name)-Alumni-Returning-for-Visit)
 
-[Persona 3](https://github.com/SCCapstone/UofSCTourAR/wiki/Persona-3:-(give-name)-Parent-Touring-with-Kid)
+[Persona 3](https://github.com/SCCapstone/UofSCTourAR/wiki/Persona-3:-Marie-Calendar,-Parent-touring-USC-with-her-son)
 

@@ -1,1 +1,4 @@
-Marissa is an 18 year old senior in high school
+![Marissa Pastides](https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=334&q=80)Marissa is an 18 year old senior in high school currently in the process of applying for colleges. She is interested in the University of South Carolina, and loves the old buildings on campus. She's interested in learning more about the university, and learning about the history behind buildings and statues on the Horseshoe. 
+Marisa is on campus for a tour, and wants to tour at her own pace but still learn all of the interesting things about the school. 
+**GOALS**
+Give Marissa an app that allows her to see the campus in person with information about all of the landmarks at her fingertips.

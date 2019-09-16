@@ -9,4 +9,4 @@ Logs
 Personas
 * [Marissa Pastides](https://github.com/SCCapstone/UofSCTourAR/wiki/Persona-1:-Marissa-Pastides,-Prospective-USC-Student)
 * [Kevin Rutledge](https://github.com/SCCapstone/UofSCTourAR/wiki/Persona-2:-Kevin-Rutledge,-Alumni-Returning-for-Visit)
-* [Marie Calendar](https://github.com/SCCapstone/UofSCTourAR/wiki/Persona-3:-Marie-Calendar,-Parent-Touring-with-Kid)
+* [Marie Calendar](https://github.com/SCCapstone/UofSCTourAR/wiki/Persona-3:-Marie-Calendar,-Parent-touring-USC-with-her-son)

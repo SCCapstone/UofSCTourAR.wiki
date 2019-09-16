@@ -8,4 +8,5 @@ Logs
 ***
 Personas
 * [Marissa Pastides](https://github.com/SCCapstone/UofSCTourAR/wiki/Persona-1:-Marissa-Pastides,-Prospective-USC-Student)
-* 
+* [Kevin Rutledge](https://github.com/SCCapstone/UofSCTourAR/wiki/Persona-2:-(give-name)-Alumni-Returning-for-Visit)
+* [Marie Calendar]

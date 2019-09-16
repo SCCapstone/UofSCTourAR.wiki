@@ -4,3 +4,5 @@ Logs
 * [Lewis](https://github.com/SCCapstone/UofSCTourAR/wiki/Wade-Lewis-Personal-Log)
 * [Nickerson](https://github.com/SCCapstone/UofSCTourAR/wiki/Ayla-Nickerson-Personal-Log)
 * [Tippabhatla](https://github.com/SCCapstone/UofSCTourAR/wiki/Prithvi-Tippabhatla-Personal-Log)
+Personas
+*[Marissa Pastides](https://github.com/SCCapstone/UofSCTourAR/wiki/Persona-1:-Marissa-Pastides,-Prospective-USC-Student)

@@ -15,7 +15,7 @@
 [Prithvi Tippabhatla](https://github.com/SCCapstone/UofSCTourAR/wiki/Prithvi-Tippabhatla-Personal-Log)
 
 ## Personas
-[Persona 1](https://github.com/SCCapstone/UofSCTourAR/wiki/Persona-1:-(give-name)-Prospective-USC-Student)
+[Persona 1](https://github.com/SCCapstone/UofSCTourAR/wiki/Persona-1:-Marissa-Pastides,-Prospective-USC-Student)
 
 [Persona 2](https://github.com/SCCapstone/UofSCTourAR/wiki/Persona-2:-(give-name)-Alumni-Returning-for-Visit)
 

@@ -15,9 +15,9 @@
 [Prithvi Tippabhatla](https://github.com/SCCapstone/UofSCTourAR/wiki/Prithvi-Tippabhatla-Personal-Log)
 
 ## Personas
-[Persona 1](https://github.com/SCCapstone/UofSCTourAR/wiki/Persona-1:-Marissa-Pastides,-Prospective-USC-Student)
+[Persona 1: Marissa Pastides](https://github.com/SCCapstone/UofSCTourAR/wiki/Persona-1:-Marissa-Pastides,-Prospective-USC-Student)
 
-[Persona 2](https://github.com/SCCapstone/UofSCTourAR/wiki/Persona-2:-Kevin-Rutledge,-Alumni-Returning-for-Visit)
+[Persona 2: Kevin Rutledge](https://github.com/SCCapstone/UofSCTourAR/wiki/Persona-2:-Kevin-Rutledge,-Alumni-Returning-for-Visit)
 
-[Persona 3](https://github.com/SCCapstone/UofSCTourAR/wiki/Persona-3:-Marie-Calendar,-Parent-touring-USC-with-her-son)
+[Persona 3: Marie Calendar](https://github.com/SCCapstone/UofSCTourAR/wiki/Persona-3:-Marie-Calendar,-Parent-touring-USC-with-her-son)
 

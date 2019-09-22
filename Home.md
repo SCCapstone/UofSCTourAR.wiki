@@ -21,3 +21,5 @@
 
 [Persona 3: Marie Calendar](https://github.com/SCCapstone/UofSCTourAR/wiki/Persona-3:-Marie-Calendar,-Parent-touring-USC-with-her-son)
 
+## Design
+[M5: Rough Design](https://github.com/SCCapstone/UofSCTourAR/wiki/Rough-Designs)

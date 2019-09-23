@@ -1,4 +1,4 @@
-#September 22nd 2019
+# September 22nd 2019
 Met with team to create rough designs and sketch out vision for the application. Completed Milestone 5.
 
 # September 15th 2019

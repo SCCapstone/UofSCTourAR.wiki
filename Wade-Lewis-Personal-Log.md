@@ -1,4 +1,4 @@
-##September 22nd
+## September 22nd
 Met with team to work on M5: Rough Design. Assisted in the creation of the rough designs for the main pages of the application as well as working through our ideas on how the project will work.
 
 ## September 15th

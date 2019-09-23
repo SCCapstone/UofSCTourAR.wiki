@@ -1,2 +1,2 @@
-Add Design Images here:
-<img src="https://i.imgur.com/xdsndp9.jpg">
+**Home Page:** 
+<img src="https://i.imgur.com/eqv3ZUr.jpg" height="400">

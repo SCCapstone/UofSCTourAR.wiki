@@ -1,3 +1,6 @@
+#September 22nd 2019
+Met with team to create rough designs and sketch out vision for the application. Completed Milestone 4.
+
 # September 15th 2019
 Created [Project Description](https://github.com/SCCapstone/UofSCTourAR/wiki/Project-Description) wiki page.
 

@@ -1,4 +1,4 @@
-**Home Page:** <br>
+**Home Page** <br>
 <img src="https://i.imgur.com/eqv3ZUr.jpg" height="400" align="center">
 
 ***

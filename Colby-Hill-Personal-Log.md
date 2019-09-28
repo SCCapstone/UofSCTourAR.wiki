@@ -1,3 +1,6 @@
+## September 29th, 2019
+I met with my team on Monday to plan the expectations for all of the screen designs for M5: Detailed Designs. We elected to use Justinmind to create our application's screens so that we could all collaborate on the design easily. On Saturday I created the screens for the Quiz page and the Search page.
+
 ## September 22nd, 2019
 Met with my team to plan and sketch out all of the screen designs for M5. I assisted in the discussion of application page organization as well as in the application architecture discussion.
 

@@ -14,3 +14,4 @@ Personas
 ***
 Design
 * [M5: Rough Design](https://github.com/SCCapstone/UofSCTourAR/wiki/Rough-Designs)
+* [M6: Detailed Design](https://github.com/SCCapstone/UofSCTourAR/wiki/Detailed-Design:-Screen-Details)

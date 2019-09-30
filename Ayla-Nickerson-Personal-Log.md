@@ -1,3 +1,6 @@
+### September 29th 2019
+Met with team and assigned detailed design pages to teammates. Used justinmind prototyping tool to complete detailed designs for the 'Achievements Page' and 'Map with Interactive Object' page.
+
 ### September 22nd 2019
 Met with team to discuss rough designs. Used iPad to sketch designs during team meeting and updated the Rough Designs wiki with images and descriptions.
 

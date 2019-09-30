@@ -1,3 +1,6 @@
+## September 30th
+Met with team to work on M6: Detailed Design. Created two of the pages as well as made edits to the other pages in the project.
+
 ## September 22nd
 Met with team to work on M5: Rough Design. Assisted in the creation of the rough designs for the main pages of the application as well as working through our ideas on how the project will work.
 

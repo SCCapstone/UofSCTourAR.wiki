@@ -1,12 +1,14 @@
 ### Sep 30, 2019
 
-Used justinmind
+Used justinmind.
+
+USC Colors:
 
 * [Colors - Communications and Public Affairs | University of South Carolina](https://www.sc.edu/about/offices_and_divisions/communications/toolbox/visuals/colors/index.php)
 
-Design looks good. 
+The design looks good. 
 
-Discussed adding more interactivity in the AR part. Add something (interective feature) to your Requirements milestone.
+Discussed adding more interactivity in the AR part. Add something (interactive feature) to your Requirements milestone, for example, see how the pokemon game has the user throw the ball to capture a pokemon.
 
 There will be no backend server. Focusing on AR functionality.
 

@@ -1,5 +1,5 @@
 # September 29nd 2019
-Created Navigation Bar overlay element for all screens in our prototype. Created Tour History page in our prototype. Created and populated new Wiki page for M6 including images of prototype and descriptions of each screen. Also worked on ensuring that app design was consistent between different screens.
+Created 'Navigation Bar' overlay element for all screens in our prototype. Created 'Tour History' page in our prototype. Created and populated new Wiki page for M6 including images of prototype and descriptions of each screen. Also worked on ensuring that app design was consistent between different screens.
 
 # September 22nd 2019
 Met with team to create rough designs and sketch out vision for the application. Completed Milestone 5.

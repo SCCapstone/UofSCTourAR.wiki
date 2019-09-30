@@ -1,3 +1,16 @@
+### Sep 30, 2019
+
+Used justinmind
+
+* [Colors - Communications and Public Affairs | University of South Carolina](https://www.sc.edu/about/offices_and_divisions/communications/toolbox/visuals/colors/index.php)
+
+Design looks good. 
+
+Discussed adding more interactivity in the AR part. Add something (interective feature) to your Requirements milestone.
+
+There will be no backend server. Focusing on AR functionality.
+
+
 ### Sep 16, 2019
 
 Will use Unity AR:

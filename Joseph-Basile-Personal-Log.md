@@ -1,3 +1,6 @@
+# September 29nd 2019
+Researched how to use JustInMind and explained use to the team to develop our detailed design. Designed Home Page and Object Information Screen in the detailed design.
+
 # September 22nd, 2019
 
 Attended team meeting for milestone five. Contributed to the creation of rough designs for the main pages of our app. Discussed ideas for potential features and mechanics.

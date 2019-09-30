@@ -37,6 +37,6 @@
 <br> <p>Opens camera view in full screen to display the view from the device's rear camera. When an object is spawned in the user's view, it will appear as a clickable object on the screen. This is the main interactive component of the tour. Upon clicking the object, the object's respective information screen will appear.</p>
 ***
 **Object Information Screen** <br>
-<img src="https://i.imgur.com/VpIPGxV.png" height="400">
+<img src="https://i.imgur.com/IqwFkF5.png" height="400">
 <br> <p>As mentioned above, once the interactive element is clicked from the map screen, the information menu for that location will open. After reading about the site, the user has the option to return to their tour, or complete a quiz to progress toward unlocking more achievements.</p>
 ***

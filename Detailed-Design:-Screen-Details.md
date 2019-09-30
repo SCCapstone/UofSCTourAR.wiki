@@ -4,7 +4,7 @@
 
 ***
 **Home Page** <br>
-<img src="https://i.imgur.com/pmjTWfZ.png" height="400" align="center">
+<img src=https://i.imgur.com/pmjTWfZ.png height="400" align="center">
 <br> <p>This screen contains the app name and relevant graphic as a background. It also displays three buttons: 'Start Tour', 'Tour History', and 'Achievements'. These buttons open the map, history page, and achievements page respectively.</p>
 ***
 **Achievements** <br>

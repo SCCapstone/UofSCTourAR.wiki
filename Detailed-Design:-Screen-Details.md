@@ -17,7 +17,7 @@
 <br> <p>The help page will include various FAQs about the app, directions to use the app and unlock achievements, and will help guide the user in having the most productive experience with our product.</p>
 ***
 **Map** <br>
-<img src="https://i.imgur.com/0z43bj1.png" height="400">
+<img src="https://i.imgur.com/CWAE6cm.png" height="400">
 <br> <p>The map will open an overhead, bird's eye view of the user's current location and surrounding area. This includes buttons for an expandable navigation menu and search bar. There is a non-interactive compass element in the corner to aid with orientation.</p>
 ***
 **Quiz** <br>

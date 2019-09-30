@@ -1,0 +1,1 @@
+Detailed design images and text

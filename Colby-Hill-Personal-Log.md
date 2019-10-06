@@ -1,4 +1,4 @@
-## September 29th, 2019
+## October 6th, 2019
 I met with my team and we decided what we would all be working on for the projects. Started working with Unity and working on the next milestone.
 
 ## September 29th, 2019

@@ -1,3 +1,6 @@
+### October 6th 2019
+Not much, was at Grace Hopper Celebration. Completed Unity tutorials to begin making demo app for next milestone.
+
 ### September 29th 2019
 Met with team and assigned detailed design pages to teammates. Used justinmind prototyping tool to complete detailed designs for the 'Achievements Page' and 'Map with Interactive Object' page.
 

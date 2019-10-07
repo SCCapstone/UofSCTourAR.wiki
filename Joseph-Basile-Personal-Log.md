@@ -1,4 +1,7 @@
-# September 29nd 2019
+# October 6th, 2019
+Began learning Unity and configured setup for demo app.
+
+# September 29nd, 2019
 Researched how to use JustInMind (our wireframing tool) and explained use to the team to develop our detailed design. Designed Home Page and Object Information Screen in the detailed design. Coordinated ideas, opinions, and themes with team members to provide the best design possible.
 
 # September 22nd, 2019

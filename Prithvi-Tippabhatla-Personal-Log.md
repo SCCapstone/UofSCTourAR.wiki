@@ -1,3 +1,9 @@
+# October 13th 2019
+Met with team to work on M7: Requirements milestone. Completed work on M3 demo. Uploaded demo project to Unity. 
+
+# October 1st 2019
+Began work on the M3: Research milestone.
+
 # September 29nd 2019
 Created 'Navigation Bar' overlay element for all screens in our prototype. Created 'Tour History' page in our prototype. Created and populated new Wiki page for M6 including images of prototype and descriptions of each screen. Also worked on ensuring that app design was consistent between different screens.
 

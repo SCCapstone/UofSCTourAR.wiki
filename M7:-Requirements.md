@@ -24,4 +24,11 @@
 ### 5: Quizzes and acheivements
 * **5.1** Quiz page: The quizzes can be accessed from the object information screen that is displayed at a tour stop. Each quiz will be multiple choice and upon successful completion of the quiz, points will be attributed towards certain achievements. The value of points will not be revealed to the user but will be used to keep track of progress toward achievements.
 * **5.2** Achievements: The user can view their unlocked achievements from the achievements page. As the user completes quizzes, they will progress toward unlocking higher achievements (5 quizzes successfully completed, 10 quizzes etc). Users will also be able to unlock achievements for visiting certain sites, such as all of the academic buildings.
+* **5.3** View achievements: From the Achievements page, users can view their unlocked achievements. Locked achievements will display as a lock, and unlocked achievements will show an icon. The icons can be clicked to display details about that particular achievement.
+
+### 6: Search
+* **6.1** Search: The search page will be accessible from the navigation menu and the search icon on the tour frames. The user will be able to search available tour sites. The tour sites will display with the name, and upon clicking the site, the user will see directions to navigate to the site.
+
+### 7: Navigation Menu
+* **7.1** Sliding Nav Menu: The navigation menu will be accessible from all screens of the app to give the user access to most functionalities of the app from any page. 
 

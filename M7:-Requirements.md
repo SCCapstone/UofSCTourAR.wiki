@@ -10,3 +10,7 @@
 * **2.3** Interactive object: If the user is near a tour stop that is close enough to appear within the map frame relative to the users location, the interactive object icon should display on the map. This is a clickable object that will open the user's front camera view, to enter the AR portion of the app.
 * **2.4** Compass: The compass should display in a fixed position in the bottom left hand corner of the map. The compass will orient with the map as the user moves. 
 
+### 3: Back Camera AR View
+* **3.1** Target Objects: When the user orients their back camera view to bring a tour stop in sight, an information window will pop up or a video will begin to play. The target objects will be clickable, and will bring the user to the object information screen.
+* **3.2** Back button: Although the menu button is available on this screen, the user will be able to navigate directly back to the previous view of the 2D tour frame to close the camera and exit the AR tour. 
+

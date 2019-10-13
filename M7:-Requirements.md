@@ -13,4 +13,9 @@
 ### 3: Back Camera AR View
 * **3.1** Target Objects: When the user orients their back camera view to bring a tour stop in sight, an information window will pop up or a video will begin to play. The target objects will be clickable, and will bring the user to the object information screen.
 * **3.2** Back button: Although the menu button is available on this screen, the user will be able to navigate directly back to the previous view of the 2D tour frame to close the camera and exit the AR tour. 
+* **3.3** Interactivity: The user will be able to interact with the videos that display at certain tour stops. The user will be able to play, pause, or full screen the videos, and at tour stops that only include a static information screen, they will be able to click on the target object to access the information and quiz. 
+
+### 4: Tour History 
+* **4.1** Recent stops: The user will be able to view the stops that they have visited in reverse chronological order, with the most recently visited stop first. Only stops where the user interacted with the target object will display in the history.
+* **4.2** Complete history: 
 

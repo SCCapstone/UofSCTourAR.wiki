@@ -1,3 +1,6 @@
+### October 13th 2019
+Finished demo and pushed to SCCapstone/m3-aylanickerson repo. Successfully built and ran test app to iOS device. Configured git lfs for pushing larger Unity generated files to GitHub.
+
 ### October 6th 2019
 Not much, was at Grace Hopper Celebration. Completed Unity tutorials to begin making demo app for next milestone.
 

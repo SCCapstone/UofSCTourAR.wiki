@@ -1,3 +1,13 @@
+### Oct 14, 2019
+
+Added [#6](../issues/6): add POC Issues so I can approve them.
+
+Email rmaustin@cse.sc.edu about installing Unity in macs in lab.
+
+Discussed upcoming milestone: Source control, architecture.
+
+Next meeting: demo
+
 ### Sep 30, 2019
 
 Used justinmind.

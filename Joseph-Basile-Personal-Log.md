@@ -1,5 +1,6 @@
 # October 13, 2019
-Worked with team on milestone 7: Requirements. Created a demo project with Unity.
+Worked with team on milestone 7: Requirements. Created a demo project with Unity for research milestone.
+https://github.com/SCCapstone/m3-jjbasile
 
 # October 6th, 2019
 Began learning Unity and configured setup for demo app.

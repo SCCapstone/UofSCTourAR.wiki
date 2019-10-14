@@ -1,5 +1,7 @@
 # October 13th 2019
-Met with team to work on M7: Requirements milestone. Completed work on M3 demo. Uploaded demo project to Unity. 
+Met with team to work on M7: Requirements milestone. Completed work on M3 demo. Uploaded demo project to Unity.
+
+[M3 Demo Repo](https://github.com/SCCapstone/m3-prithvi-t)
 
 # October 1st 2019
 Began work on the M3: Research milestone.

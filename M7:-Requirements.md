@@ -4,6 +4,9 @@
 * **1.3** View Achievements: User can navigate to the achievements page from the home page.
 * **Notes:** Data will be stored locally on the users device, eliminating the need for account credentials.
 
+* image here for home page, can access img link from the detailed designs milestone and just copy paste the img tac
+* might have to add breaks
+
 ### 2: Tour Frame
 * **2.1** The Map: The tour frame will give the user a birds-eye 2D map of their location and surrounding areas. The current view area of the map should move to keep the user's location icon (avatar) within the frame.
 * **2.2** Avatar: The user's current location on the map should be marked by an avatar icon. 

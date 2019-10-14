@@ -1,3 +1,6 @@
+# October 13, 2019
+Worked with team on milestone 7: Requirements. Created a demo project with Unity.
+
 # October 6th, 2019
 Began learning Unity and configured setup for demo app.
 

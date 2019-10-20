@@ -1,3 +1,9 @@
+## October 20th, 2019
+I met with my team and we discussed the Milestone 8: Architecture requirement as well as wrote out a document of the architecture. My main contributions were assisting our model by contributing with my the saved instance state provided by iOS as well as helping discuss some of the data structures and classes that we would need to use.
+
+## October 13th, 2019
+I completed major work on and finished the demo project. I decided to focus on POC for touch detection of 3D objects in the AR View as well as our quiz page. I also focused on swapping between scenes as all of these components will be vital to our app and I wanted to ensure that I could learn and test their functionality now. My demo application spawned a 3D plane on tap during AR View and it would drop as many as you wanted. If you tapped on one of the planes placed it would bring up a quiz menu where I tested the UI aspect of this as well as focusing on it swapping back to the AR view once the question was answered correctly.
+
 ## October 6th, 2019
 I met with my team and we decided what we would all be working on for the projects. Started working with Unity and working on the next milestone.
 
@@ -5,7 +11,7 @@ I met with my team and we decided what we would all be working on for the projec
 I met with my team on Monday to plan the expectations for all of the screen designs for M5: Detailed Designs. We elected to use Justinmind to create our application's screens so that we could all collaborate on the design easily. On Saturday I created the screens for the Quiz page and the Search page.
 
 ## September 22nd, 2019
-Met with my team to plan and sketch out all of the screen designs for M5. I assisted in the discussion of application page organization as well as in the application architecture discussion.
+Met with my team to plan and sketch out all of the screen designs for M5. I assisted in the discussion of the application page organization as well as in the application architecture discussion.
 
 ## September 15th, 2019
 Met with my team to discuss Milestone 4: Project Description and Personas. I assisted with the structuring of the wiki's so that you could access the Persona's from the homepage and also wrote Persona 3 (Marie Calendar).

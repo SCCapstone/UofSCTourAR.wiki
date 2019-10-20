@@ -28,3 +28,5 @@
 [M6: Detailed Design](https://github.com/SCCapstone/UofSCTourAR/wiki/Detailed-Design:-Screen-Details)
 
 [M7: Requirements](https://github.com/SCCapstone/UofSCTourAR/wiki/M7:-Requirements)
+
+[M8: Architecture](https://github.com/SCCapstone/UofSCTourAR/wiki/Architecture)

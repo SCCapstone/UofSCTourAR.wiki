@@ -42,7 +42,8 @@
 <img src="https://i.imgur.com/cijt1Sz.png" height="400" id="faq"> 
 <br>
 <br>
-# <b>Maintaining State</b>
+<b>Maintaining State</b>
+iOS State Preservation will record the configuration and current objects in memory of our App before it is closed. When the user returns to the app, the configuration and relevant objects will be restored on subsequent app launches. This functionality saves time for the user and offers a better user experience.
 <br>
 <hr>
 <p> <b>Note: </b>Because of the nature of our app, we will not need to utilize a database or complex backend. Thus, there is no database schema or list of common queries included in this milestone.</p>

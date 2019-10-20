@@ -1,3 +1,6 @@
+### October 20th 2019
+Continued to learn Unity, mostly worked with UI elements and writing scripts to add functionality to buttons (specifically to switch scenes- open AR camera on a button click). Met with team to determine models for the Architecture milestone, and created the View graphics using the detailed designs.
+
 ### October 13th 2019
 Finished demo and pushed to SCCapstone/m3-aylanickerson repo. Successfully built and ran test app to iOS device. Configured git lfs for pushing larger Unity generated files to GitHub. Met with team and completed the Requirements milestone, contributed by writing the content for the wiki page.
 

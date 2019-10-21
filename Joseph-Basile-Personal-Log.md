@@ -1,4 +1,7 @@
-# October 13, 2019
+# October 20th, 2019
+Attended team meeting to determine models for the Architecture milestone 8
+
+# October 13th, 2019
 Worked with team on milestone 7: Requirements. Created a demo project with Unity for research milestone.
 https://github.com/SCCapstone/m3-jjbasile
 

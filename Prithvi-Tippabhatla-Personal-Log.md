@@ -1,3 +1,6 @@
+# October 27th 2019
+Worked on the Source Control milestone with my team. Created and resolved a merge conflict and also created a merge commit. 
+
 # October 20th 2019
 Worked on the architecture milestone with my team. 
 

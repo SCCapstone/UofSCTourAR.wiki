@@ -1,3 +1,6 @@
+### October 27th 2019
+Created and resolved merge conflict, made merge commit. Added script to switch scenes onClick that will be used to add functionality to buttons. Helped write build instructions in readme.
+
 ### October 20th 2019
 Continued to learn Unity, mostly worked with UI elements and writing scripts to add functionality to buttons (specifically to switch scenes- open AR camera on a button click). Met with team to determine models for the Architecture milestone, and created the View graphics using the detailed designs.
 

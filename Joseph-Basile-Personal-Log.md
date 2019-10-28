@@ -1,3 +1,6 @@
+# October 27th, 2019
+Met with team to address milestone 9: Source Control. Taught team members various functions for using git and how to resolve conflicts.
+
 # October 20th, 2019
 Attended team meeting to determine models for the Architecture milestone 8
 

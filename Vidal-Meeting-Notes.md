@@ -1,3 +1,27 @@
+### Oct 28, 2019
+
+POC Issues approved:
+
+[#18 3.1 Target Object spawn](../issues/18)  
+[#17 7.0 Navigation bar](../issues/17)  
+[#16 6.1 Search page ](../issues/16)  
+[#15 6.0 Search page - basic](../issues/15)  
+[#14 4.0 Tour History page - Basic](../issues/14)  
+[#13 5.2 Achievements Page - Basic](../issues/13)  
+[#12 1.0 Home Page](../issues/12)  
+[#11 2.4 Compass](../issues/11)  
+[#10 2.1 Map View](../issues/10)  
+[#9 1.3 View Achievements button](../issues/9)  
+[#8 1.2 View Tour History button](../issues/8)  
+[#7 1.1 Begin a Tour button](../issues/7)  
+
+Lower priority are: [#16](../issues/16) [#15](../issues/15) [#14](../issues/14). These are probably beyond the required 10% for POC.
+
+REMEMBER: We will need the app on testflight so we can test it.
+
+For next meeting:
+* demo: something AR should happen.
+
 ### Oct 14, 2019
 
 Added [#6](../issues/6): add POC Issues so I can approve them.

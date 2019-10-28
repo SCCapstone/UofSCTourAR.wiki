@@ -1,3 +1,6 @@
+# October 20th 2019
+Worked on the architecture milestone with my team. 
+
 # October 13th 2019
 Met with team to work on M7: Requirements milestone. Completed work on M3 demo. Uploaded demo project to Unity.
 

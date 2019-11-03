@@ -1,3 +1,6 @@
+## October 27th, 2019
+I created and resolved a merge conflict, made merge commit. Helped other group members create their merge conflict also. Helped write build instructions in the readme.
+
 ## October 20th, 2019
 I met with my team and we discussed the Milestone 8: Architecture requirement as well as wrote out a document of the architecture. My main contributions were assisting our model by contributing with my the saved instance state provided by iOS as well as helping discuss some of the data structures and classes that we would need to use.
 

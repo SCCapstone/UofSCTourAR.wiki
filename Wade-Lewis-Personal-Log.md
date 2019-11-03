@@ -1,5 +1,11 @@
+## November 3
+Met with my team to complete M10: Ethical, Legal, and Security Considerations.
+
+## October 28
+Created the design for the readme for our project. Updated the instructions on how to Build/Run the app.
+
 ## October 21
-Created and pushed the foundation for our project to GitHub.Met with team to complete M*: Architecture.
+Created and pushed the foundation for our project to GitHub. Met with team to complete M8: Architecture.
 
 ## October 14th
 Met with team over Skype to work on and complete M7: Requirements. Completed M3: Research and updated to repo - SCCapstone/m3-wlewis55

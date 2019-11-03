@@ -31,7 +31,7 @@
 
 [M8: Architecture](https://github.com/SCCapstone/UofSCTourAR/wiki/Architecture)
 
-## Ethical, Legal, Security
+## Ethical, Legal, Security Considerations
 [Ethical Issues](https://github.com/SCCapstone/UofSCTourAR/wiki/Ethical-Issues)
 
 [Legal Issues](https://github.com/SCCapstone/UofSCTourAR/wiki/Legal-Issues)

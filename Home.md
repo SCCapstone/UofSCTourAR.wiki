@@ -33,4 +33,7 @@
 
 ## Ethical, Legal, Security
 [Ethical Issues](https://github.com/SCCapstone/UofSCTourAR/wiki/Ethical-Issues)
+
+[Legal Issues](https://github.com/SCCapstone/UofSCTourAR/wiki/Legal-Issues)
+
 [Security Considerations](https://github.com/SCCapstone/UofSCTourAR/wiki/Security-Issues)

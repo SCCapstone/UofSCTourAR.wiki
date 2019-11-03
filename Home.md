@@ -36,4 +36,4 @@
 
 [Legal Issues](https://github.com/SCCapstone/UofSCTourAR/wiki/Legal-Issues)
 
-[Security Considerations](https://github.com/SCCapstone/UofSCTourAR/wiki/Security-Issues)
+[Security Issues](https://github.com/SCCapstone/UofSCTourAR/wiki/Security-Issues)

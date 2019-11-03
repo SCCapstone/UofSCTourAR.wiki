@@ -17,3 +17,9 @@ Design
 * [M6: Detailed Design](https://github.com/SCCapstone/UofSCTourAR/wiki/Detailed-Design:-Screen-Details)
 * [M7: Requirements](https://github.com/SCCapstone/UofSCTourAR/wiki/M7:-Requirements)
 * [M8: Architecture](https://github.com/SCCapstone/UofSCTourAR/wiki/Architecture)
+
+***
+Considerations
+*[Ethical Issues](https://github.com/SCCapstone/UofSCTourAR/wiki/Ethical-Issues)
+*[Legal Issues](https://github.com/SCCapstone/UofSCTourAR/wiki/Legal-Issues)
+*[Security Considerations](https://github.com/SCCapstone/UofSCTourAR/wiki/Security-Issues)

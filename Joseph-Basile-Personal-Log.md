@@ -1,3 +1,6 @@
+# November 3rd, 2019
+Attended team meeting to discuss milestone 10, Ethical, Legal, and Security Considerations. After the team agreed on what to include, I reviewed and checked the considerations for spelling and grammar.
+
 # October 27th, 2019
 Met with team to address milestone 9: Source Control. Taught team members various functions for using git and how to resolve conflicts.
 

@@ -1,3 +1,6 @@
+### November 3rd 2019
+Created and wrote ethical, legal, and security consideration wiki pages with team. 
+
 ### October 27th 2019
 Created and resolved merge conflict, made merge commit. Added script to switch scenes onClick that will be used to add functionality to buttons. Helped write build instructions in readme.
 

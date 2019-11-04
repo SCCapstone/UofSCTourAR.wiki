@@ -1,5 +1,5 @@
 ## November 3rd, 2019
-Meeting with my team today to discuss the next milestone.
+Met with the team today to discuss M10 and I assisted the team in writing the responses concerning the Ethical, Legal, and Security Considerations.
 
 ## October 27th, 2019
 I created and resolved a merge conflict, made merge commit. Helped other group members create their merge conflict also. Helped write build instructions in the readme.

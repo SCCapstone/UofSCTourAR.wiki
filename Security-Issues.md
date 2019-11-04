@@ -1,1 +1,2 @@
-.
+<p> Our app will request access to the camera in order to open the AR view. This permission will be saved after the user grants it the first time. The users GPS location will be tracked to monitor where they are on campus and in respect to the tour stops around them. While we will be accessing this data so the user can successfully complete their AR tour, this data will not be saved. </p>
+<p> Since we are not using a backend database, there will be no risk of a database attack. By using up to date versions of Unity and associated packages, we will be better prepared to respond to unforeseen security risks, and the software itself will be the most secure version. </p>

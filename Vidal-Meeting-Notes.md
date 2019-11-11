@@ -1,7 +1,7 @@
 ### Nov 11, 2019
 * Joseph Basile [@jjbasile](https://github.com/jjbasile) -- late
 
-Demo: homepage, AR placement of object on a reference image.
+Demo: homepage, AR placement of object on a reference image. App with AR did not run because of licensing issues: fixing it by using testflight.
 
 Have started work on menu (sliding)
 Have started setting up testflight.

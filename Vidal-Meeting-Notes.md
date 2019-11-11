@@ -1,3 +1,16 @@
+### Nov 11, 2019
+* Joseph Basile [@jjbasile](https://github.com/jjbasile)
+
+Demo: homepage, AR placement of object on a reference image.
+
+Have started work on menu (sliding)
+Have started setting up testflight.
+
+Good progress: 👍 
+
+For next meeting:
+* demo in phone, testflight working, menu,
+
 ### Oct 28, 2019
 
 POC Issues approved:

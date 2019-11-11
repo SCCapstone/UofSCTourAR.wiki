@@ -1,5 +1,5 @@
 ### Nov 11, 2019
-* Joseph Basile [@jjbasile](https://github.com/jjbasile)
+* Joseph Basile [@jjbasile](https://github.com/jjbasile) -- late
 
 Demo: homepage, AR placement of object on a reference image.
 

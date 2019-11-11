@@ -1,3 +1,6 @@
+# November 10th, 2019
+Briefed team on how we will be operating across github moving forward. Set up personal workstation on a Mac Mini to use for the duration of this project.
+
 # November 3rd, 2019
 Attended team meeting to discuss milestone 10, Ethical, Legal, and Security Considerations. After the team agreed on what to include, I reviewed and checked the considerations for spelling and grammar.
 

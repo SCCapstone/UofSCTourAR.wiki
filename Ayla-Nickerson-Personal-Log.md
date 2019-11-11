@@ -1,3 +1,6 @@
+### November 10th 2019
+Added homepage and AR View scenes, with temporary image tracking implemented to test functionality. Added SceneLoader script to refreshed repo that will be used to navigate scene changes in app. Pushed commit to the develop branch for review.
+
 ### November 3rd 2019
 Created and wrote ethical, legal, and security consideration wiki pages with team. 
 

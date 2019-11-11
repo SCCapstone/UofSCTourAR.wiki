@@ -1,3 +1,6 @@
+## November 10th, 2019
+Met with the team today to plans for splitting up the work for the POC milestone and did some research for TestFlight. 
+
 ## November 3rd, 2019
 Met with the team today to discuss M10 and I assisted the team in writing the responses concerning the Ethical, Legal, and Security Considerations.
 

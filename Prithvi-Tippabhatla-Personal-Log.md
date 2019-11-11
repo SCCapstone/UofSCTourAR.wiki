@@ -1,3 +1,6 @@
+# November 11th 2019
+Worked with team to discuss the division of work for POC milestone. Debugged issues with pulling data from GitHub.
+
 # October 27th 2019
 Worked on the Source Control milestone with my team. Created and resolved a merge conflict and also created a merge commit. 
 

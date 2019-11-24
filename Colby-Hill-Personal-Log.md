@@ -1,3 +1,6 @@
+## November 24th, 2019
+Working with my team on POC, constructing the tour history scene.
+
 ## November 17th, 2019
 Working on the POC and got the application deployed on TestFlight successfully.
 

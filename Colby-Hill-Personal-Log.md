@@ -1,3 +1,6 @@
+## November 17th, 2019
+Working on the POC and got the application deployed on TestFlight successfully.
+
 ## November 10th, 2019
 Met with the team today to plans for splitting up the work for the POC milestone and did some research for TestFlight. 
 

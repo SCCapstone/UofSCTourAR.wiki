@@ -1,3 +1,9 @@
+#November 24th, 2019
+Continued implementing POC concepts. Focused on implementing navbar.
+
+# November 17th, 2019
+Met with team to discuss compatibility issues and essentials for POC design. Assigned tasks with group. Started building POC.
+
 # November 10th, 2019
 Briefed team on how we will be operating across github moving forward. Set up personal workstation on a Mac Mini to use for the duration of this project.
 

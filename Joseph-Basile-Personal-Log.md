@@ -1,4 +1,4 @@
-#November 24th, 2019
+# November 24th, 2019
 Continued implementing POC concepts. Focused on implementing navbar.
 
 # November 17th, 2019

@@ -1,3 +1,9 @@
+### November 24th 2019
+Organized a team group work day, added achievements page and refined UI to look more like detailed designs
+
+### November 17th 2019
+Began working on POC issues, fixed problem with AR view, researched sliding menu UI element in unity.
+
 ### November 10th 2019
 Added homepage and AR View scenes, with temporary image tracking implemented to test functionality. Added SceneLoader script to refreshed repo that will be used to navigate scene changes in app. Pushed commit to the develop branch for review.
 

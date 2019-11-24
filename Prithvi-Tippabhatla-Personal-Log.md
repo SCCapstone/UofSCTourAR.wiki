@@ -1,3 +1,9 @@
+# November 24th 2019 
+Started working on research for the search page and navigation bar. 
+
+# November 17th 2019
+Began work on POC, attempted to add a back button to the AR Unity scene created by a team member. Debugged issues with Git LFS.
+
 # November 11th 2019
 Worked with team to discuss the division of work for POC milestone. Debugged issues with pulling data from GitHub.
 

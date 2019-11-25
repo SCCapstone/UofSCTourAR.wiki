@@ -1,5 +1,5 @@
 ## November 24th, 2019
-Working with my team on POC, constructing the tour history scene.
+Working with my team on POC, I handled two issues today for the POC M11 milestone and helped some of my team members working towards others. 
 
 ## November 17th, 2019
 Working on the POC and got the application deployed on TestFlight successfully.

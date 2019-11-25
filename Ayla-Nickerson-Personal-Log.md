@@ -2,7 +2,7 @@
 Organized a team group work day, added achievements page and refined UI to look more like detailed designs. Wrote a script to enable panel popups to display information about achievements onclick.
 
 ### November 17th 2019
-Began working on POC issues, fixed problem with AR view, researched sliding menu UI element in unity.
+Began working on POC issues, fixed problem with AR view, researched sliding menu UI element in unity. Worked through build issues with team to refine the local build process for testing. 
 
 ### November 10th 2019
 Added homepage and AR View scenes, with temporary image tracking implemented to test functionality. Wrote SceneLoader script to refreshed repo that will be used to navigate scene changes in app. Pushed commit to the develop branch for review.

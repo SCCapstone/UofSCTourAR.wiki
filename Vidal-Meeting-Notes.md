@@ -1,3 +1,16 @@
+### Dec 2, 2019
+
+Demo:
+* Various pages implemented
+* map 
+* can draw in AR
+
+Good progress! 👍 
+
+Remember to explain how your app works in the Release. 
+
+
+
 ### Nov 11, 2019
 * Joseph Basile [@jjbasile](https://github.com/jjbasile) -- late
 

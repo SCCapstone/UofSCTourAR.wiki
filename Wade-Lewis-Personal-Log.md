@@ -1,22 +1,22 @@
-## December 1
+## December 1st
 Completed POC for AR functionality. Uses plane detection and spawns an object on screen tap (on plane).
 
-## November 24
+## November 24th
 Completed POC for Mapbox functionally. Imported the Mapbox assets and created Map scene which loads a map of the users current location. Also shows current GPS coords.
 
-## November 17
+## November 17th
 Began looking into how the Mapbox SDK works with Unity and how it will be implemented within out project.
 
-## November 10
+## November 10th
 Discussed with my team members which issues each of us wanted to tackle for the POC due in December.
 
-## November 3
+## November 3rd
 Met with my team to complete M10: Ethical, Legal, and Security Considerations.
 
-## October 28
+## October 28th
 Created the design for the readme for our project. Updated the instructions on how to Build/Run the app.
 
-## October 21
+## October 21st
 Created and pushed the foundation for our project to GitHub. Met with team to complete M8: Architecture.
 
 ## October 14th

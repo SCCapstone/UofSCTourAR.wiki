@@ -1,3 +1,6 @@
+### December 1st 2019
+Troubleshot issues in develop branch before another team member deployed the app to Test Flight. Continued working on POC issues, specifically the side navigation menu.
+
 ### November 24th 2019
 Organized a team group work day, added achievements page and refined UI to look more like detailed designs. Wrote a script to enable panel popups to display information about achievements onclick.
 

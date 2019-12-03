@@ -1,5 +1,5 @@
 # December 1st, 2019
-Worked to develop and debug Milestone 11. Solved all merge conflicts. Restored repository to proper state
+Worked to develop and debug Milestone 11. Solved all merge conflicts. Restored repository to proper state.
 
 # November 24th, 2019
 Continued implementing POC concepts. Focused on implementing navbar.

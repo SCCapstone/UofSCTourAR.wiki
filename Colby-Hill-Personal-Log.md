@@ -1,3 +1,6 @@
+## December 1st, 2019
+Working with my team on POC, I assisted with the development of multiple features for M11. Also, I managed test flight and started archiving builds for the team as well as creating deployments for the team and for demos.
+
 ## November 24th, 2019
 Working with my team on POC, I handled two issues today for the POC M11 milestone and helped some of my team members working towards others. Also I started a dev FAQ wiki page to keep all the build issues/common problem solutions in one place.
 

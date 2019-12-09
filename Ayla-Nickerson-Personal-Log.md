@@ -1,3 +1,6 @@
+### December 8th 2019
+Finished up final product for proof of concept. Implemented final ui fixes for POC demo, reviewed final project before pushing to master and deploying to testflight. Made powerpoint presentation for demo, completed peer evaluations.
+
 ### December 1st 2019
 Troubleshot issues in develop branch before another team member deployed the app to Test Flight. Continued working on POC issues, specifically the side navigation menu.
 

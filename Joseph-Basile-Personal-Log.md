@@ -1,3 +1,6 @@
+# December 8th, 2019
+Worked with group to tie up all last minute issue for POC, presented POC with group, submitted peer evaluations.
+
 # December 1st, 2019
 Worked to develop and debug Milestone 11. Solved all merge conflicts. Restored repository to proper state.
 

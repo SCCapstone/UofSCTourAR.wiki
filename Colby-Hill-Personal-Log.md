@@ -1,8 +1,11 @@
+## December 5th, 2019
+Working with my team on POC, And also helping prepare the presentation for M12. Also, I built and deployed multiple versions of the app to test flight and added my team members as Internal testers to the App Store Connect so that we could rapidly and efficiently deploy to TestFlight amongst us.
+
 ## December 1st, 2019
 Working with my team on POC, I assisted with the development of multiple features for M11. Also, I managed test flight and started archiving builds for the team as well as creating deployments for the team and for demos.
 
 ## November 24th, 2019
-Working with my team on POC, I handled two issues today for the POC M11 milestone and helped some of my team members working towards others. Also I started a dev FAQ wiki page to keep all the build issues/common problem solutions in one place.
+Working with my team on POC, I handled two issues today for the POC M11 milestone and helped some of my team members working towards others. Also, I started a dev FAQ wiki page to keep all the build issues/common problem solutions in one place.
 
 ## November 17th, 2019
 Working on the POC and got the application deployed on TestFlight successfully.

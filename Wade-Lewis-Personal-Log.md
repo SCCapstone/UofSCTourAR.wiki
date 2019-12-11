@@ -1,3 +1,6 @@
+## December 8th
+Prepared Demo for POC. Added a video and images to the spawned object. Reviewed code before pushing to master. Contributed to the presentation for the POC.
+
 ## December 1st
 Completed POC for AR functionality. Uses plane detection and spawns an object on screen tap (on plane).
 

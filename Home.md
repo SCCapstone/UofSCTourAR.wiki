@@ -39,4 +39,7 @@
 [Security Issues](https://github.com/SCCapstone/UofSCTourAR/wiki/Security-Issues)
 
 ## Development Help
-[Dev FAQ](https://github.com/SCCapstone/UofSCTourAR/wiki/FAQ)
+[Dev FAQ](https://github.com/SCCapstone/UofSCTourAR/wiki/FAQ
+
+## Brainstorming
+[Brainstorming](https://github.com/SCCapstone/UofSCTourAR/wiki/Potential-Features-Upgrades-for-the-spring-semester)

@@ -4,6 +4,7 @@ AR Foundation 3.*
 
 ## Features
 * Points of interest on Map
+* Mapbox!
 * Animations:
   * Character
   * UI

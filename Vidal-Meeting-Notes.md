@@ -1,3 +1,10 @@
+### Jan 23, 2020
+* Joseph Basile [@jjbasile](https://github.com/jjbasile)
+
+For next meeting:
+- testing: what can you test?
+- Add Beta Issues, discuss
+
 ### Dec 2, 2019
 
 Demo:

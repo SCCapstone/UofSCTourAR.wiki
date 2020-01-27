@@ -1,3 +1,9 @@
+## January 26th, 2019
+Met with the team to determine the best way to test our application due to the semi-complex nature of its functionality. Ending up deciding to test with Unity.
+
+## January 19th, 2019
+Met with the team to discuss plans for the semester and overviewed all of the upcoming deadlines.
+
 ## December 5th, 2019
 Working with my team on POC, And also helping prepare the presentation for M12. Also, I built and deployed multiple versions of the app to test flight and added my team members as Internal testers to the App Store Connect so that we could rapidly and efficiently deploy to TestFlight amongst us.
 

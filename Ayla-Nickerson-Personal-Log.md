@@ -1,3 +1,9 @@
+### January 26th 2020
+Had team meeting and meeting with Vidal, discussed the issues to be created for each milestone. Looked into testing methods for Unity apps, including test-driven development in the Unity test runner and other methods that can be used to test within Xcode.
+
+### January 19th 2020
+Planned meeting with team and began to look into Spring semester milestones
+
 ### December 8th 2019
 Finished up final product for proof of concept. Implemented final ui fixes for POC demo, reviewed final project before pushing to master and deploying to testflight. Made powerpoint presentation for demo, completed peer evaluations.
 
@@ -39,3 +45,5 @@ Researched and wrote two personas and updated the repo with a wiki page for each
 
 ### September 8th 2019
 Started personal log, submitted meeting time request form for team, set up Slack workspace for communication. Met with team to complete the 'form teams' requirement.
+
+

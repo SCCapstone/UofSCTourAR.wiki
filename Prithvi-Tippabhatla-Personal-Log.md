@@ -1,4 +1,4 @@
-#J anuary 26th 2020
+# January 26th 2020
 Had team meeting and meeting with Vidal, discussed the issues to be created for each milestone. Looked into testing methods for Unity apps, including test-driven development in the Unity test runner and other methods that can be used to test within Xcode.
 
 # January 19th 2020

@@ -1,3 +1,12 @@
+#J anuary 26th 2020
+Had team meeting and meeting with Vidal, discussed the issues to be created for each milestone. Looked into testing methods for Unity apps, including test-driven development in the Unity test runner and other methods that can be used to test within Xcode.
+
+# January 19th 2020
+Planned meeting with team and began to look into Spring semester milestones
+
+# December 8th 2019
+Finished final product for proof of concept. Reviewed changes to search page and UI before pushing to TestFlight. Worked on PowerPoint for demo presentation and completed peer evaluations.
+
 # November 24th 2019 
 Started working on research for the search page and navigation bar. 
 

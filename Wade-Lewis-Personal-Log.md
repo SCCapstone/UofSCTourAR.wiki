@@ -1,3 +1,6 @@
+## February 3rd
+Met with team members to discuss testing and talk over our goals for the semester. Worked with teammates to start functionality for unit testing.
+
 ## December 8th
 Prepared Demo for POC. Added a video and images to the spawned object. Reviewed code before pushing to master. Contributed to the presentation for the POC.
 

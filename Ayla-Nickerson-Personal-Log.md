@@ -1,3 +1,6 @@
+### February 2nd 2020
+Researched UI testing tools. Added the AltUnityTester package to project and began writing UI tests. Troubleshot issues with the testing tool with teammate and shared process to write and execute UI tests with team.
+
 ### January 26th 2020
 Had team meeting and meeting with Vidal, discussed the issues to be created for each milestone. Looked into testing methods for Unity apps, including test-driven development in the Unity test runner and other methods that can be used to test within Xcode.
 

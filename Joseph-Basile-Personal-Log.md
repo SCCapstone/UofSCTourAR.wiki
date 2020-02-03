@@ -1,5 +1,5 @@
 # February 2nd, 2020
-Met with team, Xcode testing has been scrapped in favor of direct Unity testing, delved further into unit testing research, and produced a unit test
+Met with team, Xcode testing has been scrapped in favor of direct Unity testing, delved further into unit testing research, and produced a unit test.
 
 # January 26th, 2020
 Met with team to discuss Milestone 13, testing. Decided to invest into unit testing for milestone, began exploring possible options. Xcode testing seems promising.

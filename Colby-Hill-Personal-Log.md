@@ -1,7 +1,10 @@
-## January 26th, 2019
+## February 2nd, 2020
+Learned how to write Unit Tests for Unity and wrote four Unit Tests for Milestone 13 to test our Search feature and other very basic components. Handled the merging of PRs for the milestone and tagged the commit for M13.
+
+## January 26th, 2020
 Met with the team to determine the best way to test our application due to the semi-complex nature of its functionality. Ending up deciding to test with Unity.
 
-## January 19th, 2019
+## January 19th, 2020
 Met with the team to discuss plans for the semester and overviewed all of the upcoming deadlines.
 
 ## December 5th, 2019

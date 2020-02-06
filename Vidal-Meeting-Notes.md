@@ -1,3 +1,23 @@
+### Feb 6, 2020
+* Prithvi Tippabhatla [@prithvi-t](https://github.com/prithvi-t)
+
+Using [AltUnity Tester - UI Test Automation - Asset Store](https://assetstore.unity.com/packages/tools/utilities/altunity-tester-ui-test-automation-112101) for integration testing. Docs at [AltUnityTester](https://gitlab.com/altom/altunity/altunitytester)
+
+and [Introduction To Unity Unit Testing | raywenderlich.com](https://www.raywenderlich.com/9454-introduction-to-unity-unit-testing), unit testing.
+
+Beta Issues approved:
+
+[#51 Tour stop data ](../issues/51)  
+[#50 Data collection - tour stops](../issues/50)  
+[#49 Script - Tour stop UI](../issues/49)  
+[#48 AR Object - Interactive](../issues/48)  
+[#32 Spawn interactable objects on map](../issues/32)  
+[#31 Saving Functionality (JSON)](../issues/31)  
+
+For next meeting:
+- demo
+
+
 ### Jan 23, 2020
 * Joseph Basile [@jjbasile](https://github.com/jjbasile)
 

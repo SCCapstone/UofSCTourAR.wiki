@@ -1,3 +1,9 @@
+## February 16th, 2020
+This week I closed two issues for the beta. The first was focused on integrating a way to load static assets from JSON files for our app (tour stops) and the second was focused on how to save and load user data files that will be customized and changed due to app events. I created classes for each type and met with the group to determine object definitions for Tour Stops, Achievements, and Tour history. With this issue, I also created classes to abstract the management of each of these object types so that we could easily and efficiently update them on specific app events (e.g. update tour history when a new tour stop is visited)
+
+## February 9th, 2020
+I met with my group to discuss how to break up the work for the beta milestone and assigned myself some issues to work on this week.
+
 ## February 2nd, 2020
 Learned how to write Unit Tests for Unity and wrote four Unit Tests for Milestone 13 to test our Search feature and other very basic components. Handled the merging of PRs for the milestone and tagged the commit for M13.
 

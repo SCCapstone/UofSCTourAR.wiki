@@ -1,3 +1,9 @@
+### February 16th 2020
+Added screenshot instructions for testing to close issue.
+
+### Febryary 9th 2020 
+Wrote UI tests. 
+
 ### February 2nd 2020
 Researched UI testing tools. Added the AltUnityTester package to project and began writing UI tests. Troubleshot issues with the testing tool with teammate and shared process to write and execute UI tests with team.
 

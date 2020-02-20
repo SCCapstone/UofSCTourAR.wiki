@@ -1,3 +1,18 @@
+### Feb 20, 2020
+* Prithvi Tippabhatla [@prithvi-t](https://github.com/prithvi-t)
+* Joseph Basile [@jjbasile](https://github.com/jjbasile)
+
+Demo: 
+* user can double-tap on icon and popup box comes up. Data comes from json file. 
+* the box has 2 buttons the user can tap: left for text info, right for photos of that place.
+
+Working on map to place the POIs.
+
+Good progress! 
+
+For next meeting:
+- demo
+
 ### Feb 6, 2020
 * Prithvi Tippabhatla [@prithvi-t](https://github.com/prithvi-t)
 

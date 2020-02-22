@@ -1,3 +1,9 @@
+#February 12th 2020
+Began working on improvements to search page functionality. Mainly, researching how to index our tour stops into the search function. 
+
+# February 2nd 2020
+Met with team to discuss the writing of unit tests and other team milestones. Began writing simple unit tests for our various scripts.
+
 # January 26th 2020
 Had team meeting and meeting with Vidal, discussed the issues to be created for each milestone. Looked into testing methods for Unity apps, including test-driven development in the Unity test runner and other methods that can be used to test within Xcode.
 

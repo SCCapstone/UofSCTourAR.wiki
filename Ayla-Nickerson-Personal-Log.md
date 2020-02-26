@@ -1,3 +1,6 @@
+### February 23rd 2020
+Working on placing POI objects on 2D map. Trying methods using the point of interest placements in the Unity editor by Latitude and Longitude and also creating a custom tileset for mapbox with our POIs on it.
+
 ### February 16th 2020
 Added screenshot instructions for testing to close issue.
 

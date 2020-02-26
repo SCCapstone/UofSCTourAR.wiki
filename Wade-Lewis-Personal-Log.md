@@ -1,3 +1,9 @@
+## February 24th
+Worked with Colby to get the information in the UofSC Cube to read from a json file.
+
+## February 17th
+Created UofSC Prefab, created buttons to show information panels.
+
 ## February 3rd
 Met with team members to discuss testing and talk over our goals for the semester. Worked with teammates to start functionality for unit testing.
 

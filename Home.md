@@ -41,5 +41,5 @@
 ## Development Help
 [Dev FAQ](https://github.com/SCCapstone/UofSCTourAR/wiki/FAQ)
 
-## TODO
+## Sources
 [Potential Features/Upgrades for the Spring Semester](https://github.com/SCCapstone/UofSCTourAR/wiki/Potential-Features-Upgrades-for-the-spring-semester)

@@ -42,4 +42,4 @@
 [Dev FAQ](https://github.com/SCCapstone/UofSCTourAR/wiki/FAQ)
 
 ## Sources
-[Potential Features/Upgrades for the Spring Semester](https://github.com/SCCapstone/UofSCTourAR/wiki/Sources)
+[Image Sources](https://github.com/SCCapstone/UofSCTourAR/wiki/Sources)

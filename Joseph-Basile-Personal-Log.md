@@ -1,3 +1,12 @@
+# February 23rd, 2020
+Researched and found a solution to a major issue. Apple prevented free accounts from signing and deploying apps for testing in Xcode with iOS (13.3.1). To counter this we were left with only one option, but it was not feasible (moneywise for our situation). After consulting with Ryan Austin, we leased some devices from him that are on an appropriate iOS without the bug. Development continues.
+
+# February 16th, 2020
+Began compiling information for use in our tour stops. Created a resource list so we can index where all our information is sourced from.
+
+# February 9th, 2020
+Attended group meeting in order to determine how to distribute the workload for the beta milestone and received my share of the work. Wrote unit tests.
+
 # February 2nd, 2020
 Met with team, Xcode testing has been scrapped in favor of direct Unity testing, delved further into unit testing research, and produced a unit test.
 

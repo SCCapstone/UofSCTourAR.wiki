@@ -1,3 +1,6 @@
+### March 1st 2020
+Finished issues for beta release. Created a custom dataset for our points of interest, created a Mapbox tileset from that dataset and added the custom tileset to our project. The custom tileset allowed us to spawn our own prefabs at each POI. Worked with Wade to update the dataset fields and tourStops JSON file to be compatible to load the correct tour stops at each POI from the Mapbox dataset. 
+
 ### February 23rd 2020
 Working on placing POI objects on 2D map. Trying methods using the point of interest placements in the Unity editor by Latitude and Longitude and also creating a custom tileset for mapbox with our POIs on it.
 

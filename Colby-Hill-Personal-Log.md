@@ -1,5 +1,9 @@
+## March 1st, 2020
+This week I assisted get ready for the beta by helping integrate the JSON data into other parts of the application. Additionally, I helped merge a few PRs. Finally, I was responsible for building and uploading the application to TestFlight for the Beta Release.
+
 ## February 23rd, 2020
-This week I assisted get ready for the beta by meeting with group members to implement by data management solutions from last week. I integrated the file management with the AR view and created a solution to dynamically load tour stops. 
+This week I assisted get ready for the beta by meeting with group members to implement by data management solutions from last week. I integrated the file management with the AR view and created a solution to dynamically load tour stops.
+
 ## February 16th, 2020
 This week I closed two issues for the beta. The first was focused on integrating a way to load static assets from JSON files for our app (tour stops) and the second was focused on how to save and load user data files that will be customized and changed due to app events. I created classes for each type and met with the group to determine object definitions for Tour Stops, Achievements, and Tour history. With this issue, I also created classes to abstract the management of each of these object types so that we could easily and efficiently update them on specific app events (e.g. update tour history when a new tour stop is visited)
 

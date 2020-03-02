@@ -1,5 +1,5 @@
 # March 1st, 2020
-Attended team meetings to address beta issues. Finished updating and storing information for tourstops. Links are in Wiki for reference. Helped other members debug issues. Began working on modular menu for robustness of our application 
+Attended team meetings to address beta issues. Finished updating and storing information for tourstops. Links are in Wiki for reference. Helped other members debug issues. Began working on modular menu for robustness of our application.
 
 # February 23rd, 2020
 Researched and found a solution to a major issue. Apple prevented free accounts from signing and deploying apps for testing in Xcode with iOS (13.3.1). To counter this we were left with only one option, but it was not feasible (moneywise for our situation). After consulting with Ryan Austin, we leased some devices from him that are on an appropriate iOS without the bug. Development continues.

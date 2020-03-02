@@ -1,1 +1,0 @@
-### This wiki page is to document where the images in our project were found.

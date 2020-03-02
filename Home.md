@@ -42,4 +42,4 @@
 [Dev FAQ](https://github.com/SCCapstone/UofSCTourAR/wiki/FAQ)
 
 ## Sources
-[Image Sources](https://github.com/SCCapstone/UofSCTourAR/wiki/Sources)
+[Information Sources](https://github.com/SCCapstone/UofSCTourAR/wiki/Sources)

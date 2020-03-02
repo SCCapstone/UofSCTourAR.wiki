@@ -1,5 +1,5 @@
 # March 1st 2020
-WOrked with team to ensure all requirements were completed for Beta Release milestone. 
+Worked with team to ensure all requirements were completed for Beta Release milestone. 
 
 # February 27th 2020
 Completed the majority of search page functionality in preparation for Beta release. Tour stops are now pulling information from a JSON file and are searchable. 

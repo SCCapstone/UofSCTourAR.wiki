@@ -5,4 +5,4 @@ Within the Unity editor, select the Windows tab and "AltUnityTester"
 
 The AltUnityRunner window will open within the Unity editor. Select the tests you would like to run, select the environment, and click "Run Selected Tests".
 
-<img src = https://imgur.com/a/rk4D14h>
+<img src = https://imgur.com/a/rk4D14h />

@@ -4,7 +4,7 @@
 
 Add list of the specific achievements to an Issue.
 
-For RC1 add some new feature(s): I am looking for some user interaction, make it more game-like.
+For RC1 add some new feature(s): I am looking for some user interaction, make it more game-like. Add sound?
 
 Beta looks good.
 

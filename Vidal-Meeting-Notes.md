@@ -1,3 +1,18 @@
+### Mar 5, 2020
+* Wade Lewis [@wlewis55](https://github.com/wlewis55)
+* Colby Hill [@colbyhill21](https://github.com/colbyhill21)
+
+Add list of the specific achievements to an Issue.
+
+For RC1 add some new feature(s): I am looking for some user interaction, make it more game-like.
+
+Beta looks good.
+
+For next meeting:
+- Add RC1 Issues above, 
+- demo
+
+
 ### Feb 20, 2020
 * Prithvi Tippabhatla [@prithvi-t](https://github.com/prithvi-t)
 * Joseph Basile [@jjbasile](https://github.com/jjbasile)

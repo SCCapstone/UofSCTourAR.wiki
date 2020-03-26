@@ -1,3 +1,9 @@
+## March 23rd 
+Continued to make improvements to the ARView Scene.
+
+## March 2nd
+Prepared the app for its Beta release. Created the photo functionality within the ARView Scene, where the stop's photo names are loaded from the json file and the corresponding photos appear. Also developed the way the POI's use the loaded data from the Mapbox tileset and load the corresponding data when the ARView scene is opened.
+
 ## February 24th
 Worked with Colby to get the information in the UofSC Cube to read from a json file.
 

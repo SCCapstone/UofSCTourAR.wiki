@@ -1,3 +1,15 @@
+## March 29th, 2020
+Started to work on and help integrate the achievement tracking system.
+
+## March 22nd, 2020
+Started planning the integration of an achievement tracking mechanism triggered by app events.
+
+## March 15th, 2020
+Pushed a build to TestFlight to test out a new feature.
+
+## March 8th, 2020
+My team met this week to discuss the next milestone and decide who should be assigned to each issue.
+
 ## March 1st, 2020
 This week I assisted get ready for the beta by helping integrate the JSON data into other parts of the application. Additionally, I helped merge a few PRs. Finally, I was responsible for building and uploading the application to TestFlight for the Beta Release.
 

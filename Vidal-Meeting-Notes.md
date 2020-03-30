@@ -1,3 +1,16 @@
+### Mar 30, 2020
+
+RC1 Issues:
+
+[#78 Clicking on stop in AR View populates first button on Search Page ](../issues/78)  
+[#74 Achievements counter](../issues/74)  
+[#73 Some images populate incorrectly from JSON](../issues/73)  
+[#54 Tour history - populate fields](../issues/54)  
+[#53 Search functionality - fix](../issues/53)  
+[#84 Some tour stops show up as ??? or null in map and ar view](../issues/84)  
+[#81 M14 feedback](../issues/81)  
+
+
 ### Mar 5, 2020
 * Wade Lewis [@wlewis55](https://github.com/wlewis55)
 * Colby Hill [@colbyhill21](https://github.com/colbyhill21)

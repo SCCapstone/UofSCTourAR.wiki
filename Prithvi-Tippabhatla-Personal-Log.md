@@ -1,3 +1,6 @@
+# March 22nd 2020
+Continued working on fixing search functionality bugs.
+
 # March 1st 2020
 Worked with team to ensure all requirements were completed for Beta Release milestone. 
 

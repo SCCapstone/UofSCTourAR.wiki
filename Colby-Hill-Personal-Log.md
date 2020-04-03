@@ -1,3 +1,6 @@
+## April 5th, 2020
+This week I met with the team to discuss the RC1 milestone and also testing for other groups. Additionally, I worked with Joe to explain the manageAchievements script I wrote to handle the Achievements File IO easily and help him integrate that script into the achievements page.
+
 ## March 29th, 2020
 Started to work on and help integrate the achievement tracking system.
 

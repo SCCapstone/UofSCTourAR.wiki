@@ -1,3 +1,15 @@
+### March 29th 2020
+Added source credits scene and wrote script to open external hyperlinks to cite our sources where we gathered information and images for the tour stops. Met with group to discuss and wrap up the final RC1 features and determined a plan for testing another teams app.
+
+### March 22nd 
+Continued working in Mapbox to refine data points
+
+### March 15th
+COVID-19 
+
+### March 8th
+Spring Break
+
 ### March 1st 2020
 Finished issues for beta release. Created a custom dataset for our points of interest, created a Mapbox tileset from that dataset and added the custom tileset to our project. The custom tileset allowed us to spawn our own prefabs at each POI. Worked with Wade to update the dataset fields and tourStops JSON file to be compatible to load the correct tour stops at each POI from the Mapbox dataset. 
 

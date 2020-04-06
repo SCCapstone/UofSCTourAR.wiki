@@ -1,3 +1,12 @@
+# April 5th, 2020
+Achievements and tour history are completed for the RC1 milestone. They have been designed them to be modular and dynamic, making additions such as new achievements very easy to implement. This includes being able to repurpose some structures created to create new features in the future as well (such as achievements --> tour history).
+
+# March 29th, 2020
+Further progress on achievements, tracking system completed.
+
+# March 22nd, 2020
+Switched focus to achievements for RC1. Made a design plan for how I intend to integrate it.
+
 # March 1st, 2020
 Attended team meetings to address beta issues. Finished updating and storing information for tourstops. Links are in Wiki for reference. Helped other members debug issues. Began working on modular menu for robustness of our application.
 

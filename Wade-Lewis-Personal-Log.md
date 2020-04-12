@@ -1,3 +1,12 @@
+## April 12th
+Started reviewing the Accountabilities app.
+
+## April 6th
+Added animations after button tap in the AR Scene, got reset button working for the achievements page.
+
+## March 30th
+Worked with group to make sure we were ready to implement our goals for RC1.
+
 ## March 23rd 
 Continued to make improvements to the ARView Scene.
 

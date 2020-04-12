@@ -1,3 +1,9 @@
+### April 12th 2020
+Began testing Accountabilities app and opening bugs in their repo. Working on UI bug fixes and adding requested quiz feature.
+
+### April 5th 2020
+Started test plan for the team we are testing and made sure the team testing us was able to test our app since it is location based. They will use iSpoofer to simulate their location on campus.
+
 ### March 29th 2020
 Added source credits scene and wrote script to open external hyperlinks to cite our sources where we gathered information and images for the tour stops. Met with group to discuss and wrap up the final RC1 features and determined a plan for testing another teams app.
 

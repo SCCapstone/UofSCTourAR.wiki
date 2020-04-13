@@ -1,3 +1,6 @@
+# April 13th, 2020
+Reviewed peer app "Accountable" and opened found potential bugs, which were opened as issues for the team.
+
 # April 5th, 2020
 Achievements and tour history are completed for the RC1 milestone. They have been designed them to be modular and dynamic, making additions such as new achievements very easy to implement. This includes being able to repurpose some structures created to create new features in the future as well (such as achievements --> tour history).
 

@@ -1,3 +1,12 @@
+# April 13th 2020
+Met with the team to discuss progress and flesh out details about quiz functionality. I began working with Wade on the creation of the website for our application.
+
+# April 7th 2020
+Began bug testing Accountable application.
+
+# March 30th 2020
+Began looking into quiz functionality and how it would be integrated into the app. 
+
 # March 22nd 2020
 Continued working on fixing search functionality bugs.
 

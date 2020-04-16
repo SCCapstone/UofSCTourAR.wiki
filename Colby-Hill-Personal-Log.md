@@ -1,8 +1,14 @@
+## April 19th, 2020
+This week I met wrote 11 new unit tests for the M13: Part 2 milestone. I 
+
+## April 12th, 2020
+This week I met with the team to start discussing how we would split up the last few tasks. I was assigned to fix the persistent data bug we encountered in RC1. 
+
 ## April 5th, 2020
 This week I met with the team to discuss the RC1 milestone and also testing for other groups. Additionally, I worked with Joe to explain the manageAchievements script I wrote to handle the Achievements File IO easily and help him integrate that script into the achievements page. Also, I worked with Prithvi in order to help him load the list of tour stops for the search bar. Finally, I tested the build and pushed our release to TestFlight.
 
 ## March 29th, 2020
-Started to work on and help integrate the achievement tracking system.
+I started to work on and help integrate the achievement tracking system.
 
 ## March 22nd, 2020
 Started planning the integration of an achievement tracking mechanism triggered by app events.

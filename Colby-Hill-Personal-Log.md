@@ -1,5 +1,5 @@
 ## April 19th, 2020
-This week I met wrote 11 new unit tests for the M13: Part 2 milestone. I 
+This week I met wrote 11 new unit tests for the M13: Part 2 milestone. I am also working on a fix for the persistent data storage bug.
 
 ## April 12th, 2020
 This week I met with the team to start discussing how we would split up the last few tasks. I was assigned to fix the persistent data bug we encountered in RC1. 

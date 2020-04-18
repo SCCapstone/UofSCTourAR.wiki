@@ -1,3 +1,6 @@
+# April 19th, 2020
+Amended bugs found in "Accountable" to include more details for reproduction. Met with team, began work on quiz feature.
+
 # April 12th, 2020
 Reviewed peer app "Accountable" and opened found potential bugs, which were opened as issues for the team.
 

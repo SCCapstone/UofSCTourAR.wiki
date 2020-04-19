@@ -1,8 +1,8 @@
 ## April 19th, 2020
-This week I met wrote 11 new unit tests for the M13: Part 2 milestone. I am also working on a fix for the persistent data storage bug.
+My task for this week was to fix the persistent storage bug we were having. To fix this bug, I reintegrated the ManageTourHistory script with the Tour History scene. Changed our file IO to write to a specific folder so that we wouldn't have to worry about a read-only environment. I identified why persistent storage was not working correctly - a combination of trying to write in a read-only environment and improper configuration of the ManageTourHistory and manageAchievements scripts. I fixed the problem with persistent storage in Tour History and in Achievements. Also, I improved the Tour History page so that it displays Tour Stop Name instead of Building ID.
 
 ## April 12th, 2020
-This week I met with the team to start discussing how we would split up the last few tasks. I was assigned to fix the persistent data bug we encountered in RC1. 
+This week I met wrote 11 new unit tests for the M13: Part 2 milestone. Met with the team to start discussing how we would split up the last few tasks. I was assigned to fix the persistent data bug we encountered in RC1. 
 
 ## April 5th, 2020
 This week I met with the team to discuss the RC1 milestone and also testing for other groups. Additionally, I worked with Joe to explain the manageAchievements script I wrote to handle the Achievements File IO easily and help him integrate that script into the achievements page. Also, I worked with Prithvi in order to help him load the list of tour stops for the search bar. Finally, I tested the build and pushed our release to TestFlight.

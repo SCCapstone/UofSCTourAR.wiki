@@ -1,3 +1,6 @@
+## April 20th
+Added the Quiz panel with animations and a Reset Button/function to the AR scene.
+
 ## April 12th
 Started reviewing the Accountabilities app.
 

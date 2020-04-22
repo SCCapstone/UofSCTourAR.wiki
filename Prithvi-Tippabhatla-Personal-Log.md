@@ -1,3 +1,6 @@
+# April 21st 2020
+Worked on the quiz functionality including helping with the scripts and writing questions.
+
 # April 13th 2020
 Met with the team to discuss progress and flesh out details about quiz functionality. I began working with Wade on the creation of the website for our application.
 

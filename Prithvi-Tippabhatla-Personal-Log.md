@@ -1,3 +1,6 @@
+# April 22nd 2020
+Worked with Wade to fix bugs in Search and Tour History. Recorded a portion of the video for our application demo and fixed some UI issues on the website. 
+
 # April 21st 2020
 Worked on the quiz functionality including helping with the scripts and writing questions.
 

@@ -1,3 +1,6 @@
+### April 19th 2020
+Completed testing of Accountability. Helped with initial quiz scripts and populated quiz data. Adjusted UI to scale to different screen sizes. Recorded, edited and voiced over video tutorial and added text, images and team members contact links to website.
+
 ### April 12th 2020
 Began testing Accountabilities app and opening bugs in their repo. Working on UI bug fixes and adding requested quiz feature.
 

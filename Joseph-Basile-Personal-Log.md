@@ -1,3 +1,6 @@
+# April 26th, 2020
+Wrote the scripts for the quiz feature. Provided its functionality. Worked with team to tie up loose ends for 1.0 release.
+
 # April 19th, 2020
 Amended bugs found in "Accountable" to include more details for reproduction. Met with team, began work on quiz feature.
 

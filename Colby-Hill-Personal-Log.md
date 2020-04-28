@@ -1,3 +1,9 @@
+## April 27th, 2020
+I pushed the final build to Test Flight for our M18 1.0 Release.
+
+## April 26th, 2020
+This week I fixed a major bug in our app that we discovered which was that quizzes did not save properly either. So I identified the root cause of the saving issue for quizzes and fixed that problem. With quizzes saving properly, I decided to also add metadata to our quiz file so that they could preserve state throughout sessions exactly until they were manually reset.
+
 ## April 19th, 2020
 My task for this week was to fix the persistent storage bug we were having. To fix this bug, I reintegrated the ManageTourHistory script with the Tour History scene. Changed our file IO to write to a specific folder so that we wouldn't have to worry about a read-only environment. I identified why persistent storage was not working correctly - a combination of trying to write in a read-only environment and improper configuration of the ManageTourHistory and manageAchievements scripts. I fixed the problem with persistent storage in Tour History and in Achievements. Also, I improved the Tour History page so that it displays Tour Stop Name instead of Building ID. Used a tool called Prettify, to format our code perfectly to make it easier to read through.
 
